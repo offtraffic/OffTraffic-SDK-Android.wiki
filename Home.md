@@ -8,7 +8,7 @@ _Instructions:_
 
 Code:
 * _//import the library
-import io.offtraffic.*;
+* import io.offtraffic.*;
 * _//use this function to initialize the sdk_
 * OffTraffic.Initialize(getApplicationContext(), publisher_id, other_id);
 * _//use this function to download interstitials locally_
