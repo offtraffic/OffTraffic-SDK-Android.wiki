@@ -13,3 +13,13 @@ Code:
 * OffTraffic.downloadInterstitials();
 * _//use this function to show an interstitial_
 * OffTraffic.showInterstitial();
+
+
+**Screenshots:**
+![](http://valiprod.com/offtraffic/screenshots_android/1.png)
+![](http://valiprod.com/offtraffic/screenshots_android/2.png)
+![](http://valiprod.com/offtraffic/screenshots_android/3.png)
+![](http://valiprod.com/offtraffic/screenshots_android/4.png)
+![](http://valiprod.com/offtraffic/screenshots_android/5.png)
+![](http://valiprod.com/offtraffic/screenshots_android/6.png)
+![](http://valiprod.com/offtraffic/screenshots_android/7.png)
