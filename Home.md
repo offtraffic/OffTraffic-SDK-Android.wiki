@@ -16,7 +16,7 @@ Code:
 
 
 **Screenshots:**
-![](http://valiprod.com/offtraffic/screenshots_android/1.png)
+![](http://valiprod.com/offtraffic/screenshots_android/1.png  | width=100)
 ![](http://valiprod.com/offtraffic/screenshots_android/2.png)
 ![](http://valiprod.com/offtraffic/screenshots_android/3.png)
 ![](http://valiprod.com/offtraffic/screenshots_android/4.png)
