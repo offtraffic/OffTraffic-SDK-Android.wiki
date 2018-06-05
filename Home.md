@@ -16,7 +16,8 @@ Code:
 
 
 **Screenshots:**
-![](http://valiprod.com/offtraffic/screenshots_android/1.png =250x250)
+<img src="http://valiprod.com/offtraffic/screenshots_android/1.png" alt="alt text" width="50%" height="50%">
+![](http://valiprod.com/offtraffic/screenshots_android/1.png)
 ![](http://valiprod.com/offtraffic/screenshots_android/2.png)
 ![](http://valiprod.com/offtraffic/screenshots_android/3.png)
 ![](http://valiprod.com/offtraffic/screenshots_android/4.png)
