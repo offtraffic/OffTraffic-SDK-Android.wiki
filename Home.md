@@ -1,16 +1,21 @@
 **This is the official OffTraffic.io Android SDK**
 
-In order to download the latest .aar file go here:
+In order to download the latest .aar file go here: https://github.com/offtraffic/OffTraffic-SDK-Android/tree/aar/Aar
 
 _Instructions:_
 * Import the offtraffic.aar file
 * Write in your gradle file
 
+
+dependencies{
+ implementation files('libs/offtraffic.aar')
+}
+
 Code:
 * _//import the library
 * import io.offtraffic.*;
 * _//use this function to initialize the sdk_
-* OffTraffic.Initialize(getApplicationContext(), publisher_id, other_id);
+* OffTraffic.Initialize(getApplicationContext(), publisher_id, placement_id);
 * _//use this function to download interstitials locally_
 * OffTraffic.downloadInterstitials();
 * _//use this function to show an interstitial_
