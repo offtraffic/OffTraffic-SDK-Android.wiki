@@ -15,12 +15,5 @@ Code:
 * OffTraffic.showInterstitial();
 
 
-**Screenshots:**
-<img src="http://valiprod.com/offtraffic/screenshots_android/1.png" alt="alt text" width="50%" height="50%">
-![](http://valiprod.com/offtraffic/screenshots_android/1.png)
-![](http://valiprod.com/offtraffic/screenshots_android/2.png)
-![](http://valiprod.com/offtraffic/screenshots_android/3.png)
-![](http://valiprod.com/offtraffic/screenshots_android/4.png)
-![](http://valiprod.com/offtraffic/screenshots_android/5.png)
-![](http://valiprod.com/offtraffic/screenshots_android/6.png)
-![](http://valiprod.com/offtraffic/screenshots_android/7.png)
+
+<img src="http://valiprod.com/offtraffic/screenshots_android/1.png" width="20%" height="20%">
