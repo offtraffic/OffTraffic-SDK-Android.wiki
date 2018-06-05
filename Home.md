@@ -7,9 +7,9 @@ _Instructions:_
 * Write in your gradle file
 
 Code:
-_//use this function to initialize the sdk_
-OffTraffic.Initialize(getApplicationContext(), publisher_id, other_id);
-_//use this function to download interstitials locally_
-OffTraffic.downloadInterstitials();
-_//use this function to show an interstitial_
-OffTraffic.showInterstitial();
+* _//use this function to initialize the sdk_
+* OffTraffic.Initialize(getApplicationContext(), publisher_id, other_id);
+* _//use this function to download interstitials locally_
+* OffTraffic.downloadInterstitials();
+* _//use this function to show an interstitial_
+* OffTraffic.showInterstitial();
